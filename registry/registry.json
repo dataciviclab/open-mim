@@ -2,7 +2,7 @@
   "schema_version": 2,
   "repo": "open-mim",
   "source_repo": "dataciviclab/open-mim",
-  "updated_at": "2026-11-25",
+  "updated_at": "2026-12-02",
   "gcs": {
     "clean": "year",
     "prefix": "open-mim/"
@@ -130,7 +130,7 @@
         "mim_alunni_corso_eta__mart_comune"
       ],
       "last_run": {
-        "at": "2026-11-25T08:34:55.001674+00:00",
+        "at": "2026-12-02T01:17:17.054881+00:00",
         "year": 2025,
         "status": "SUCCESS"
       }
@@ -244,7 +244,7 @@
         "mim_anagrafica_scuole_statali__mart_scuole_statali_geo"
       ],
       "last_run": {
-        "at": "2026-11-25T08:32:17.953613+00:00",
+        "at": "2026-12-02T01:14:05.002905+00:00",
         "year": 2024,
         "status": "SUCCESS"
       }
@@ -349,7 +349,7 @@
         "mim_docenti_supplenti__mart_contratti"
       ],
       "last_run": {
-        "at": "2026-11-25T08:35:23.384058+00:00",
+        "at": "2026-12-02T01:17:51.961195+00:00",
         "year": 2024,
         "status": "SUCCESS"
       }
@@ -437,7 +437,7 @@
         "mim_docenti_titolari__mart_fasce_eta"
       ],
       "last_run": {
-        "at": "2026-11-25T08:35:36.465052+00:00",
+        "at": "2026-12-02T01:18:06.571752+00:00",
         "year": 2024,
         "status": "SUCCESS"
       }
@@ -515,8 +515,8 @@
         "mim_personale_ata__mart_fasce_eta"
       ],
       "last_run": {
-        "at": "2026-11-25T08:35:52.281721+00:00",
-        "year": 2023,
+        "at": "2026-12-02T01:18:26.376543+00:00",
+        "year": 2024,
         "status": "SUCCESS"
       }
     },
@@ -599,7 +599,7 @@
         "mim_personale_ata_supplenti__mart_tipologia"
       ],
       "last_run": {
-        "at": "2026-11-25T08:35:45.457674+00:00",
+        "at": "2026-12-02T01:18:17.239970+00:00",
         "year": 2024,
         "status": "SUCCESS"
       }
@@ -712,7 +712,7 @@
         "mim_scuola_infanzia__mart_comune"
       ],
       "last_run": {
-        "at": "2026-11-25T08:36:05.043214+00:00",
+        "at": "2026-12-02T01:18:39.656266+00:00",
         "year": 2025,
         "status": "SUCCESS"
       }
@@ -736,12 +736,56 @@
         "start": 2016,
         "end": 2024
       },
+      "columns": [
+        {
+          "name": "anno",
+          "type": "INTEGER",
+          "role": "dimension",
+          "semantic_type": "year"
+        },
+        {
+          "name": "provincia",
+          "type": "VARCHAR",
+          "role": "dimension",
+          "semantic_type": "province_code"
+        },
+        {
+          "name": "ordine_scuola",
+          "type": "VARCHAR",
+          "role": "dimension"
+        },
+        {
+          "name": "docenti_titolari",
+          "type": "BIGINT",
+          "role": "metric"
+        },
+        {
+          "name": "docenti_supplenti",
+          "type": "BIGINT",
+          "role": "metric"
+        },
+        {
+          "name": "docenti_totali",
+          "type": "BIGINT",
+          "role": "metric"
+        },
+        {
+          "name": "quota_supplenti_docenti_pct",
+          "type": "DOUBLE",
+          "role": "metric"
+        },
+        {
+          "name": "rapporto_titolari_supplenti",
+          "type": "DOUBLE",
+          "role": "metric"
+        }
+      ],
       "mart_refs": [
         "personale_scuola__mart_personale_ordine",
         "personale_scuola__mart_personale_provincia"
       ],
       "last_run": {
-        "at": "2026-11-25T08:36:06.865768+00:00",
+        "at": "2026-12-02T01:18:42.081452+00:00",
         "year": 2024,
         "status": "SUCCESS"
       }
@@ -765,12 +809,61 @@
         "start": 2016,
         "end": 2024
       },
+      "columns": [
+        {
+          "name": "anno",
+          "type": "INTEGER",
+          "role": "dimension",
+          "semantic_type": "year"
+        },
+        {
+          "name": "provincia",
+          "type": "VARCHAR",
+          "role": "dimension",
+          "semantic_type": "province_code"
+        },
+        {
+          "name": "ordine_scuola",
+          "type": "VARCHAR",
+          "role": "dimension"
+        },
+        {
+          "name": "alunni",
+          "type": "BIGINT",
+          "role": "metric"
+        },
+        {
+          "name": "docenti_titolari",
+          "type": "BIGINT",
+          "role": "metric"
+        },
+        {
+          "name": "rapporto_alunni_docenti",
+          "type": "DOUBLE",
+          "role": "metric"
+        },
+        {
+          "name": "quota_femminile_docenti_pct",
+          "type": "DOUBLE",
+          "role": "metric"
+        },
+        {
+          "name": "quota_docenti_over54_pct",
+          "type": "DOUBLE",
+          "role": "metric"
+        },
+        {
+          "name": "n_scuole",
+          "type": "BIGINT",
+          "role": "metric"
+        }
+      ],
       "mart_refs": [
         "scuola_base__mart_scuola_ordine",
         "scuola_base__mart_scuola_provincia"
       ],
       "last_run": {
-        "at": "2026-11-25T08:36:07.316197+00:00",
+        "at": "2026-12-02T01:18:42.516540+00:00",
         "year": 2024,
         "status": "SUCCESS"
       }
