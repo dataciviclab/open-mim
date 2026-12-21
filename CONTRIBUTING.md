@@ -22,7 +22,7 @@ out/                output pipeline (gitignored)
 1. Crea/modifica `datasets/<slug>/dataset.yml` e `sql/`.
 2. Documenta fonti in `docs/sources.md` e scelte in `docs/decisions.md`.
 3. Aggiorna `docs/data_dictionary.md` e `docs/dataset-registry.md`.
-4. Esegui `make check`, `make run-all`, `make test`.
+4. Esegui `make check`, `make run-all` (o `make run-all YEARS=latest`), `make test`.
 5. Apri una PR con il template del repo.
 
 ## Standard
