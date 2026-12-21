@@ -66,7 +66,7 @@ domanda civica → Discussion → Issue → analisi / notebook / output
 ADR-001):
 
 - `datasets/` + `support/` — contratti dei dataset (`dataset.yml` + `sql/`)
-- `Makefile` — interfaccia stabile: `make check`, `make run`, `make test`
+- `Makefile` — interfaccia stabile e sottile: `make check`, `make run-all`, `make run/<slug>`, `make test`
 - `pyproject.toml` — dipendenze e config (nessun `requirements.txt` duplicato)
 - `docs/` — documentazione locale
 - `tests/` — contract test minimi
@@ -84,8 +84,11 @@ la logica di esecuzione: definisce input, regole e output attesi per ogni datase
 
 ```bash
 pip install -e ".[dev,pipeline]"
-make check        # valida tutti i dataset.yml (preflight)
-make run-all      # esegue i support dataset e i dataset (RAW → CLEAN → MART)
+make check        # preflight aggregato di support, dataset e compose
+make run-all      # seeds + batch dataset e compose (RAW → CLEAN → MART)
+make run-all YEARS=latest   # solo ultimo anno configurato
+make run-raw|run-clean|run-mart  # un layer sui dataset (input in locale)
+make run/<slug>   # un solo dataset (es. run/mim-alunni-corso-eta)
 make test         # contract test della repo
 ```
 
