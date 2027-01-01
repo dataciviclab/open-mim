@@ -2,7 +2,7 @@
   "schema_version": 2,
   "repo": "open-mim",
   "source_repo": "dataciviclab/open-mim",
-  "updated_at": "2026-12-02",
+  "updated_at": "2027-01-01",
   "gcs": {
     "clean": "year",
     "prefix": "open-mim/"
@@ -130,7 +130,7 @@
         "mim_alunni_corso_eta__mart_comune"
       ],
       "last_run": {
-        "at": "2026-12-02T01:17:17.054881+00:00",
+        "at": "2027-01-01T14:35:34.976875+00:00",
         "year": 2025,
         "status": "SUCCESS"
       }
@@ -244,7 +244,7 @@
         "mim_anagrafica_scuole_statali__mart_scuole_statali_geo"
       ],
       "last_run": {
-        "at": "2026-12-02T01:14:05.002905+00:00",
+        "at": "2027-01-01T14:32:19.530747+00:00",
         "year": 2024,
         "status": "SUCCESS"
       }
@@ -349,7 +349,7 @@
         "mim_docenti_supplenti__mart_contratti"
       ],
       "last_run": {
-        "at": "2026-12-02T01:17:51.961195+00:00",
+        "at": "2027-01-01T14:36:21.845483+00:00",
         "year": 2024,
         "status": "SUCCESS"
       }
@@ -437,7 +437,7 @@
         "mim_docenti_titolari__mart_fasce_eta"
       ],
       "last_run": {
-        "at": "2026-12-02T01:18:06.571752+00:00",
+        "at": "2027-01-01T14:36:48.414842+00:00",
         "year": 2024,
         "status": "SUCCESS"
       }
@@ -515,7 +515,7 @@
         "mim_personale_ata__mart_fasce_eta"
       ],
       "last_run": {
-        "at": "2026-12-02T01:18:26.376543+00:00",
+        "at": "2027-01-01T14:37:24.943674+00:00",
         "year": 2024,
         "status": "SUCCESS"
       }
@@ -599,7 +599,7 @@
         "mim_personale_ata_supplenti__mart_tipologia"
       ],
       "last_run": {
-        "at": "2026-12-02T01:18:17.239970+00:00",
+        "at": "2027-01-01T14:37:07.968173+00:00",
         "year": 2024,
         "status": "SUCCESS"
       }
@@ -712,7 +712,7 @@
         "mim_scuola_infanzia__mart_comune"
       ],
       "last_run": {
-        "at": "2026-12-02T01:18:39.656266+00:00",
+        "at": "2027-01-01T14:37:50.944901+00:00",
         "year": 2025,
         "status": "SUCCESS"
       }
@@ -785,7 +785,7 @@
         "personale_scuola__mart_personale_provincia"
       ],
       "last_run": {
-        "at": "2026-12-02T01:18:42.081452+00:00",
+        "at": "2027-01-01T14:37:53.423733+00:00",
         "year": 2024,
         "status": "SUCCESS"
       }
@@ -863,7 +863,7 @@
         "scuola_base__mart_scuola_provincia"
       ],
       "last_run": {
-        "at": "2026-12-02T01:18:42.516540+00:00",
+        "at": "2027-01-01T14:37:53.567556+00:00",
         "year": 2024,
         "status": "SUCCESS"
       }
@@ -1146,6 +1146,56 @@
       ]
     }
   ],
-  "checks": [],
+  "checks": [
+    {
+      "id": "mim_alunni_corso_eta",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "mim_anagrafica_scuole_statali",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "mim_docenti_supplenti",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "mim_docenti_titolari",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "mim_personale_ata",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "mim_personale_ata_supplenti",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    },
+    {
+      "id": "mim_scuola_infanzia",
+      "status": "warn",
+      "detail": "dataset.description assente",
+      "action": "aggiungere una descrizione di perimetro e unità di analisi",
+      "rule": "missing_description"
+    }
+  ],
   "codelists": []
 }
